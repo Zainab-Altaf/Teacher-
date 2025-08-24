@@ -1,0 +1,14 @@
+CREATE TABLE TEACHER (
+    Teacher_id NUMBER PRIMARY KEY,
+    Name VARCHAR2(50),
+    DEPT_Name VARCHAR2(50),
+    Qualification VARCHAR2(100),
+    Experience NUMBER
+);
+INSERT INTO TEACHER (Teacher_id, Name, DEPT_Name, Qualification, Experience)VALUES
+(1, 'Phool', 'BSCS', 'MPhil', 3)',
+(2, 'Ahmad', 'BS-Zoology', 'MS', 5)',
+(3, 'Fatima', 'BSIT', 'BS', 1)',
+(4, 'DR.Yaseen', 'BS-STAT', 'PHD', 4)',
+(5, 'Amna', 'BSSE', 'MPhil', 2);
+SELECT * FROM TEACHER
